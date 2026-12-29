@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.39.1](https://github.com/yukazakiri/koakademy/compare/v1.39.0...v1.39.1) (2026-12-29)
+
+
+### Build System
+
+* **deps:** bump the composer-minor group across 1 directory with 5 updates ([#866](https://github.com/yukazakiri/koakademy/issues/866)) ([9b86edf](https://github.com/yukazakiri/koakademy/commit/9b86edfc9163f441deb501b52b9d0c7454af9020))
+* **deps:** bump the composer-patch group across 1 directory with 8 updates ([#855](https://github.com/yukazakiri/koakademy/issues/855)) ([82e9191](https://github.com/yukazakiri/koakademy/commit/82e9191caf079635dbe9e3252333cff8d6030e15))
+* **deps:** bump the koakademy-modules group across 1 directory with 6 updates ([#854](https://github.com/yukazakiri/koakademy/issues/854)) ([121c9aa](https://github.com/yukazakiri/koakademy/commit/121c9aac5ef2c441d3af5d6530968f8506e2beed))
+
 ## [1.39.0](https://github.com/yukazakiri/koakademy/compare/v1.38.1...v1.39.0) (2026-12-28)
 
 
